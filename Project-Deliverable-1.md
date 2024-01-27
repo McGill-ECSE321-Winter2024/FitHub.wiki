@@ -15,11 +15,14 @@
 * FR.12 - The visitor shall be able to create a customer account. 
 
 ### Non Functional Requirements:
-* The system shall be able to handle 3000 users at the same time.
-* The system shall be able to handle at least 10 000 sessions.
-* The system shall allow users to log in to their account in less than 10 seconds.
-* The system shall be able to have a screen refresh time of up to 5 seconds.
-* The system shall not use more than 300 MB of memory on an end user's computer at any time.
+* NR.1 - The system shall be able to handle 3000 users at the same time.
+* NR.2 - The system shall be able to handle at least 10000 sessions.
+* NR.3 - The system shall allow users to log in to their account in less than 10 seconds.
+* NR.4 - The system shall be able to have a screen refresh time of up to 5 seconds.
+* NR.5 - The system shall not use more than 300 MB of memory on an end user's computer at any time.
 
 
 ## Use-case diagrams
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bf2a6598-bf70-4979-b5ac-a56c055f66c8)
+
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
