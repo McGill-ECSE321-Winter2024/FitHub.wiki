@@ -2,13 +2,12 @@
 
 ## Meeting minute 1
 
-***
-Date: Wednesday Jan 24th
-Time: 5:30pm - 7:30pm
-Key design decisions: 
-Model the three different types of account as subclasses of the user class.
-Selection of 15 requirements.
-Selection of 6 key use cases.
+* Date: Wednesday Jan 24th
+* Time: 5:30pm - 7:30pm
+* Key design decisions: 
+** Model the three different types of account as subclasses of the user class.
+** Selection of 15 requirements.
+** Selection of 6 key use cases.
 
 ## Meeting minute 2
 Date : Wednesday Jan 31st
