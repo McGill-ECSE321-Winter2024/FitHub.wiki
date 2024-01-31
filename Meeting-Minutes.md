@@ -1,6 +1,6 @@
 # Deliverable 1
 
-## Meeting minute 1
+## Meeting minutes 1
 
 Date: Wednesday Jan 24th
 
@@ -11,7 +11,7 @@ Key design decisions:
 * Selection of 15 requirements.
 * Selection of 6 key use cases.
 
-## Meeting minute 2
+## Meeting minutes 2
 
 Date : Wednesday Jan 31st
 
