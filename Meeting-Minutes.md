@@ -22,3 +22,4 @@ Key design decisions:
 * Added a Schedule class which will hold the modifiable-by-owner opening hours 
 * Removed the 'location' string from Session class because we realized 'location' can be modelled with a floor and room number
 * Added a Location class associated to the Session class which holds the sessions floor and room number.
+* Added a Sport Center class which holds the attributes that the owner is allowed to modify
