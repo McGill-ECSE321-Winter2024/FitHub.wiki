@@ -1,6 +1,8 @@
 # Deliverable 1
 
 ## Meeting minute 1
+
+***
 Date: Wednesday Jan 24th
 Time: 5:30pm - 7:30pm
 Key design decisions: 
