@@ -26,3 +26,12 @@
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bf2a6598-bf70-4979-b5ac-a56c055f66c8)
 
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
+
+## Detailed use case specifications
+
+## Domain Model
+Class Diagram
+Key decision
+
+## Testing documentation
+(testing summary, required configs
