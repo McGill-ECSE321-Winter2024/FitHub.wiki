@@ -17,3 +17,6 @@ Date : Wednesday Jan 31st
 
 Key design decisions:
 * Assigned roles to each member 
+* We decided to add a Billing Account class composed with the Customer class after the professor said that each user can have a reusable billing information
+* We decided to add an image to the User abstract class in order to allow each user of the website to have an image associated to their account
+* We added a Schedule class which will hold the modifiable-by-owner opening hours 
