@@ -23,3 +23,4 @@ Key design decisions:
 * Removed the 'location' string from Session class because we realized 'location' can be modelled with a floor and room number
 * Added a Location class associated to the Session class which holds the sessions floor and room number.
 * Added a Sport Center class which holds the attributes that the owner is allowed to modify
+* Added an association class between Customer and Session called Registration in order to control the amount of registrations per class per customer
