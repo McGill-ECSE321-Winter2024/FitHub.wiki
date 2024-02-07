@@ -24,3 +24,13 @@ Key design decisions:
 * Added a Location class associated to the Session class which holds the sessions floor and room number.
 * Added a Sport Center class which holds the attributes that the owner is allowed to modify
 * Added an association class between Customer and Session called Registration in order to control the amount of registrations per class per customer
+
+## Meeting minutes 3
+
+Date : Wednesday Feb 7th
+
+Key design decisions:
+* Created an association class between the customer and the session class. 
+* Added ID attribute to every class for the usage of database. 
+* Changed some of the bidirectional relationships to be unidirectional or created association classes, also for database purposes. 
+* Added an enum to indicate the difficulty of the classes
