@@ -35,3 +35,4 @@ Key design decisions:
 * Changed some of the bidirectional relationships to be unidirectional or created association classes, also for database purposes. 
 * Added an enum to indicate the difficulty of the classes.
 * Added an enum to indicate the status of approval of the new propose courses.
+* Billing account is composed with Customer since the Billing Account existence is tied to the Customer's existence as an attribute. 
