@@ -33,4 +33,5 @@ Key design decisions:
 * Created an association class between the customer and the session class. 
 * Added ID attribute to every class for the usage of database. 
 * Changed some of the bidirectional relationships to be unidirectional or created association classes, also for database purposes. 
-* Added an enum to indicate the difficulty of the classes
+* Added an enum to indicate the difficulty of the classes.
+* Added an enum to indicate the status of approval of the new propose courses.
