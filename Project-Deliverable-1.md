@@ -28,6 +28,26 @@
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
 
 ## Detailed use case specifications
+ID: UC1
+Title: Login into account
+Description: A user login into their account
+Actor: A user
+Main scenario:
+The user indicates that they want to log in.
+The system displays the login form.
+The user enters their username and password.
+The system displays the homepage of the sport centre application.
+Alternative scenarios:
+* 4a) The user entered a username that does not exist in the system.
+** 4a.1) The system informs the user that they entered an invalid username.
+** 4a.2) The use case continues at step 3.
+* 4b) The user entered a password that is not valid for the specified username.
+** 4b.1) The system informs the user that they entered an invalid password.
+** 4b.2) The use case continues at step 3.
+* 4c) The user entered a password that is not valid for the specified username for the 10th time in a row.
+** 4c.1) The system informs the user that they entered an invalid password 10 times in a row and that they will have to retry in 2 minutes.
+** 4c.2) The system does not allow the user to login for 2 minutes.
+** 4c.3) The use case continues at step 3.
 
 ## Domain Model
 Class Diagram
