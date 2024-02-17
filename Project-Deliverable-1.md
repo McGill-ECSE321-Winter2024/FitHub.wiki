@@ -34,14 +34,14 @@ Title: Login into account
 Description: A user login into their account
 Actor: A user
 Main scenario:
-The user indicates that they want to log in.
-The system displays the login form.
-The user enters their username and password.
-The system displays the homepage of the sport centre application.
+* 1. The user indicates that they want to log in.
+* 2. The system displays the login form.
+* 3. The user enters their username and password.
+* 4. The system displays the homepage of the sport centre application.
 Alternative scenarios:
-* 4a) The user entered a username that does not exist in the system.
-** 4a.1) The system informs the user that they entered an invalid username.
-** 4a.2) The use case continues at step 3.
+* 4.A The user entered a username that does not exist in the system.
+    * 4.A.1) The system informs the user that they entered an invalid username.
+    * 4.A.2) The use case continues at step 3.
 * 4b) The user entered a password that is not valid for the specified username.
 ** 4b.1) The system informs the user that they entered an invalid password.
 ** 4b.2) The use case continues at step 3.
