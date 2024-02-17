@@ -149,12 +149,28 @@ Main scenario:<br />
 * 6. The customer clicks on a specific session.
 * 7. The system displays details specific to the selected session.
 
-
 ## Domain Model
 ### Class Diagram
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/114089484/764ec9c5-84eb-4f7a-bc6c-3dc79348849a)
 
 ### Key decisions
+The model includes a few classes representing different entities in the Sport center system, with each class having relevant attributes related to their function. The domain model uses appropriate data types such as integers, strings, enums, dates, and booleans to represent attributes for each class.
+
+#### Inheritance:
+The Owner, Instructor, and Customer classes inherit from the Account class, because they all share common attributes, despite having different roles. This allows us to define these attributes only one time instead of doing it for each class, which makes it easier to manage them and improves code readability.
+
+#### Associations and Multiplicities:
+* All associations between classes are unidirectional to avoid creating duplicate tables in the database. This will make the design simpler and improve database performance by preventing copies of the same tables from being created.
+* The direction of these associations represents the dependency relationship between the two associated classes. Specifically, if class A points to class B, it means that class A depends on class B (A cannot exist or function without B). For example, there is an association from Registration to Customer, because a Registration needs a Customer to exist.
+* The SportCenter class has a composition association with the Account, Course and Location classes to indicate their dependency to the SportCenter. This ensures that if a SportCenter instance is destroyed, all Accounts, Courses and Locations associated to it will cease to exist, because they cannot function properly without it.
+* The BillingAccount class has a many-to-one association to Customer, because a single Customer may have multiple billing accounts used for paying for their courses.
+* The Customer class is associated to the Session class through the Registration class (association class). This was done instead of linking directly Customer to Session to prevent having unconstrained many-to-many associations. We want to avoid them because they make data storage inefficient and is not a good practice for security.
+* There is a many-to-one association from the Session class to the Instructor (which acts as a supervisor) and Course classes, because every session class needs an Instructor and a course to be associated with when instantiated.
+
+#### Enumerations:
+<img width="558" alt="image" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/114089484/e4ac087a-de49-4b92-8507-9e5e2d28bd0c">
+
+We added a **Difficulty** enumeration to provide predefined options for selecting the level of difficulty when creating a Course instance. A **Status** enumeration was also added to keep track of the approval status of a proposed Course.
 
 ## Testing documentation
 (testing summary, required configs
