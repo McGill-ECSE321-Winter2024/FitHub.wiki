@@ -1,13 +1,13 @@
 # Requirements model
 ## Requirements
 ### Functional Requirements
-* FR.1 - The system shall allow for three types of accounts: customer, instructor, and owner.
-* FR.2 - The system shall allow customers to register for classes.
-* FR.3 - The system shall allow the instructor accounts to propose new classes.
+* FR.1 - The system shall allow for three types of user accounts: customer, instructor, and owner.
+* FR.2 - The system shall allow customers to register for courses.
+* FR.3 - The system shall allow the instructor accounts to propose new courses.
 * FR.4 - The system shall allow the owner account to update the schedule of all sessions.
 * FR.5 - The system shall allow the instructor accounts to update the schedule of the sessions they supervise.
 * FR.6 - The system shall allow the instructor accounts to propose to supervise a session.
-* FR.7 - The system shall allow the owner account to approve or disapprove newly proposed classes.
+* FR.7 - The system shall allow the owner account to approve or disapprove newly proposed courses.
 * FR.8 - The system shall allow the owner account to update the opening hours of the sport center.
 * FR.9 - The system shall allow the instructor accounts to see the information of the customers registered to their sessions.
 * FR.10 - The system shall allow the owner account to create instructor accounts. 
@@ -25,30 +25,130 @@ The diagram below describes the possible interactions a customer can have when r
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bf2a6598-bf70-4979-b5ac-a56c055f66c8)
 
 ### Use-Case Diagram 2: Administrative Management
-The diagram below describes the possible interactions an owner can have with all the session's schedules, new class types and updating opening hours. It also shows an instructor's possible interactions with updating their own session's schedules, and proposing new type of classes. 
+The diagram below describes the possible interactions an owner can have with all the session's schedules, new course and updating opening hours. It also shows an instructor's possible interactions with updating their own session's schedules, and proposing new courses. 
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
 
 ## Detailed use case specifications
-ID: UC1
-Title: Login into account
-Description: A user login into their account
-Actor: A user
-Main scenario:
+ID: UC1\
+Title: Login into account\
+Description: A user login into their account\
+Actor: A user\
+Main scenario:\
 * 1. The user indicates that they want to log in.
 * 2. The system displays the login form.
 * 3. The user enters their username and password.
 * 4. The system displays the homepage of the sport centre application.
 Alternative scenarios:
 * 4.A The user entered a username that does not exist in the system.
-    * 4.A.1) The system informs the user that they entered an invalid username.
-    * 4.A.2) The use case continues at step 3.
-* 4b) The user entered a password that is not valid for the specified username.
-** 4b.1) The system informs the user that they entered an invalid password.
-** 4b.2) The use case continues at step 3.
-* 4c) The user entered a password that is not valid for the specified username for the 10th time in a row.
-** 4c.1) The system informs the user that they entered an invalid password 10 times in a row and that they will have to retry in 2 minutes.
-** 4c.2) The system does not allow the user to login for 2 minutes.
-** 4c.3) The use case continues at step 3.
+    * 4.A.1 The system informs the user that they entered an invalid username.
+    * 4.A.2 The use case continues at step 3.
+* 4.B The user entered a password that is not valid for the specified username.
+    * 4.B.1 The system informs the user that they entered an invalid password.
+    * 4.B.2 The use case continues at step 3.
+* 4.C The user entered a password that is not valid for the specified username for the 10th time in a row.
+    * 4.C.1 The system informs the user that they entered an invalid password 10 times in a row and that they will have to retry in 2 minutes.
+    * 4.C.2 The system does not allow the user to login for 2 minutes.
+    * 4.C.3 The use case continues at step 3.
+
+ID: UC2<br />
+Title: Review a proposed course<br />
+Description: The owner needs to approve the newly created course before it can available in the application.<br />
+Actor: An owner<br />
+Main scenario:<br />
+* 1. The owner logs in successfully.
+* 2. The system displays the homepage of the sport center application.
+* 3. The owner navigates to course settings.
+* 4. The system displays all the created courses and their statuses.
+* 5. The owner selects a course that has the status "Pending Approval".
+* 6. The system asks the owner if they want to approve or disapprove the course.
+* 7. The owner approves the selected course.
+* 8. The system updates the status of the course to "Approved".
+Alternative scenarios:<br />
+* 
+
+
+ID: UC3<br />
+Title: Propose new course<br />
+Description: An instructor proposes a new course to teach.<br />
+Actor: An instructor<br />
+Main scenario: <br />
+* 1. The instructor logs in successfully.
+* 2. The system displays the homepage of the sport center application.
+* 3. The instructor navigates to course settings.
+* 4. The system displays all approved courses and their details.
+* 5. The instructor proposes a new course.
+* 6. The system displays the course proposal form.
+* 7. The instructor enters the course name and description.
+* 8. The system confirms that the course was proposed successfully and is waiting for approval.
+Alternative scenarios:<br />
+* 8.A The instructor entered an empty course name.
+    * 8.A.1 The system informs the user that the course name is required.
+    * 8.A.2 The use case continues at step 3.
+* 8.B The instructor entered a course that already exists.
+    * 8.B.1 The system informs the user that the course already exists.
+    * 8.B.2 The use case continues at step 3.
+* 8.C The user entered an empty course description.
+    * 8.C.1 The system informs the user that the course description is required.
+    * 8.C.2 The use case continues at step 3.
+
+ID: UC4<br />
+Title: Register for a session<br />
+Description: A customer registers for a session<br />
+Actor: A customer<br />
+Main scenario:
+* 1. The customer logs into the application successfully.
+* 2. The system displays the list of courses.
+* 3. The customer selects a specific course.
+* 4. The system displays the list of sessions for the course.
+* 5. The customer registers for a session of the course.
+* 6. The system indicates that the user registered for the session successfully. 
+Alternative scenarios:<br />
+* 5.A The customer tries to register for a session that is full.
+    * 5.A.1 The system informs the customer that there is no space left in the session.
+    * 5.A.2 The use case continues at step 4.
+* 5.B The customer tries to register for a session that is cancelled.
+    * 5.B.1 The system informs the customer that the session was cancelled.
+    * 5.B.2 The use case continues at step 4.
+* 5.C The customer tries to register for a session that they are already registered in.
+    * 5.C.1 The system informs the customer that they are already registered in that session.
+    * 5.C.2 The use case continues at step 4.
+* 5.D The customer tries to register for a session without setting their billings details.
+    * 5.D.1 The system informs the customer that they cannot register without setting their billing details.
+    * 5.D.2 The use case continues at step 4.
+
+ID: UC5<br />
+Title: Supervise a session<br />
+Description: An instructor proposes to supervise a session.<br />
+Actor: An instructor<br />
+Main scenario:<br />
+* 1. The instructor logs into the application successfully.
+* 2. The system displays the list of courses.
+* 3. The instructor selects a specific course.
+* 4. The system displays the list of sessions for that course.
+* 5. The instructor selects a specific session.
+* 6. The instructor proposes to supervise that session.
+* 7. The system indicates that the instructor can successfully supervise the session.
+Alternative scenarios:<br />
+* 6.A The instructor proposes to supervise a session that is cancelled.
+    * 6.A.1 The system informs the instructor that the session was cancelled.
+    * 6.A.2 The use case continues at step 4.
+* 6.B The instructor proposes to supervise a course that they are already an instructor for.
+    * 6.B.1 The system informs the user that they are already an instructor in that session.
+    * 6.B.2 The use case continues at step 4.
+
+ID: UC6<br />
+Title: View course details<br />
+Description: A customer views a specific c details<br />
+Actor: A customer<br />
+Main scenario:<br />
+* 1. The customer logs in successfully.
+* 2. The customer navigates to the courses pages.
+* 3. The system displays the list of courses currently offered.
+* 4. The customer selects a specific course.
+* 5. The system displays the overall information of the course and a list of its sessions.
+* 6. The customer clicks on a specific session.
+* 7. The system displays details specific to the selected session.
+
 
 ## Domain Model
 ### Class Diagram
