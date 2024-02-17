@@ -50,7 +50,7 @@ Alternative scenarios:
 
 ## Domain Model
 ### Class Diagram
-![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/114089484/0c2ab4a1-53a6-4a1a-8d5c-a73510080718)
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/114089484/764ec9c5-84eb-4f7a-bc6c-3dc79348849a)
 
 ### Key decisions
 
