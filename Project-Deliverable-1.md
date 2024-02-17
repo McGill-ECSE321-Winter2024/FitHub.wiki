@@ -20,10 +20,12 @@
 * NR.5 - The system shall not use more than 300 MB of memory on an end user's computer at any time.
 
 ## Use-Case Diagrams
+### Use-Case Diagram 1: Customer registers to a session
 The diagram below describes the possible interactions a customer can have when registering for a specific session. It also shows the interactions an instructor can have with supervising a session.
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bf2a6598-bf70-4979-b5ac-a56c055f66c8)
 
 ### Use-Case Diagram 2: Administrative Management
+The diagram below describes the possible interactions an owner can have with all the session's schedules, new class types and updating opening hours. It also shows an instructor's possible interactions with updating their own session's schedules, and proposing new type of classes. 
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
 
 ## Detailed use case specifications
