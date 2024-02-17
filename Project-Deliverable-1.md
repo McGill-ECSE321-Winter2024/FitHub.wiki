@@ -3,16 +3,14 @@
 ### Functional Requirements
 * FR.1 - The system shall allow for three types of accounts: customer, instructor, and owner.
 * FR.2 - The system shall allow customers to register for classes.
-* FR.3 - The system shall allow customers to cancel their registration to classes.
-* FR.4 - The system shall allow the instructor accounts to add new types of classes.
-* FR.5 - The system shall allow the owner account to update the schedule of all sessions.
-* FR.6 - The system shall allow the instructor accounts to update the schedule of the sessions they supervise.
-* FR.7 - The system shall allow the instructor accounts to propose to supervise a session.
-* FR.8 - The system shall allow the owner account to approve or disapprove newly proposed classes.
-* FR.9 - The system shall allow the owner account to update the opening hours of the sport center.
-* FR.10 - The system shall allow the instructor accounts to see the information of the customers registered to their sessions.
-* FR.11 - The system shall allow the owner account to create instructor accounts. 
-* FR.12 - The visitor shall be able to create a customer account. 
+* FR.3 - The system shall allow the instructor accounts to propose new classes.
+* FR.4 - The system shall allow the owner account to update the schedule of all sessions.
+* FR.5 - The system shall allow the instructor accounts to update the schedule of the sessions they supervise.
+* FR.6 - The system shall allow the instructor accounts to propose to supervise a session.
+* FR.7 - The system shall allow the owner account to approve or disapprove newly proposed classes.
+* FR.8 - The system shall allow the owner account to update the opening hours of the sport center.
+* FR.9 - The system shall allow the instructor accounts to see the information of the customers registered to their sessions.
+* FR.10 - The system shall allow the owner account to create instructor accounts. 
 
 ### Non Functional Requirements:
 * NR.1 - The system shall be able to handle 3000 users at the same time.
