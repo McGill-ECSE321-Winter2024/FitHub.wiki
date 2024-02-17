@@ -29,125 +29,128 @@ The diagram below describes the possible interactions an owner can have with all
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
 
 ## Detailed use case specifications
-ID: UC1\
-Title: Login into account\
-Description: A user login into their account\
-Actor: A user\
-Main scenario:\
-* 1. The user indicates that they want to log in.
-* 2. The system displays the login form.
-* 3. The user enters their username and password.
-* 4. The system displays the homepage of the sport centre application.
-Alternative scenarios:
-* 4.A The user entered a username that does not exist in the system.
-    * 4.A.1 The system informs the user that they entered an invalid username.
-    * 4.A.2 The use case continues at step 3.
-* 4.B The user entered a password that is not valid for the specified username.
-    * 4.B.1 The system informs the user that they entered an invalid password.
-    * 4.B.2 The use case continues at step 3.
-* 4.C The user entered a password that is not valid for the specified username for the 10th time in a row.
-    * 4.C.1 The system informs the user that they entered an invalid password 10 times in a row and that they will have to retry in 2 minutes.
-    * 4.C.2 The system does not allow the user to login for 2 minutes.
-    * 4.C.3 The use case continues at step 3.
+__ID: UC1__<br />
+Title: Login into account<br />
+Description: A user login into their account<br />
+Actor: A user<br />
+__Main scenario:__<br />
+1. The user indicates that they want to log in.<br />
+2. The system displays the login form.<br />
+3. The user enters their username and password.<br />
+4. The system displays the homepage of the sport centre application.<br />
+Alternative scenarios:<br />
+4.A The user entered a username that does not exist in the system.<br />
+* 4.A.1 The system informs the user that they entered an invalid username.
+* 4.A.2 The use case continues at step 3.
+4.B The user entered a password that is not valid for the specified username.<br />
+* 4.B.1 The system informs the user that they entered an invalid password.
+* 4.B.2 The use case continues at step 3.
+4.C The user entered a password that is not valid for the specified username for the 10th time in a row.<br />
+* 4.C.1 The system informs the user that they entered an invalid password 10 times in a row and that they will have to retry in 2 minutes.
+* 4.C.2 The system does not allow the user to login for 2 minutes.
+* 4.C.3 The use case continues at step 3.
 
-ID: UC2<br />
+__ID: UC2__<br />
 Title: Review a proposed course<br />
 Description: The owner needs to approve the newly created course before it can available in the application.<br />
 Actor: An owner<br />
-Main scenario:<br />
-* 1. The owner logs in successfully.
-* 2. The system displays the homepage of the sport center application.
-* 3. The owner navigates to course settings.
-* 4. The system displays all the created courses and their statuses.
-* 5. The owner selects a course that has the status "Pending Approval".
-* 6. The system asks the owner if they want to approve or disapprove the course.
-* 7. The owner approves the selected course.
-* 8. The system updates the status of the course to "Approved".
-Alternative scenarios:<br />
-* 
+__Main scenario:__<br />
+1. The owner logs in successfully.<br />
+2. The system displays the homepage of the sport center application.<br />
+3. The owner navigates to course settings.<br />
+4. The system displays all the created courses and their statuses.<br />
+5. The owner selects a course that has the status "Pending Approval".<br />
+6. The system asks the owner if they want to approve or disapprove the course.<br />
+7. The owner approves the selected course.<br />
+8. The system updates the status of the course to "Approved".<br />
+__Alternative scenarios:__<br />
+7.A The owner disapproves the selected course.<br />
+* 7.A.1 The system updates the status of the course to "Disapproved".
+7.B The owner tries to approve a course that is already in an "Approved" state.<br />
+* 7.B.1 The system informs the owner that they cannot approve an already approved course.
+* 7.B.2 The use case continues at step 6.
 
-
-ID: UC3<br />
+__ID: UC3__<br />
 Title: Propose new course<br />
 Description: An instructor proposes a new course to teach.<br />
 Actor: An instructor<br />
-Main scenario: <br />
-* 1. The instructor logs in successfully.
-* 2. The system displays the homepage of the sport center application.
-* 3. The instructor navigates to course settings.
-* 4. The system displays all approved courses and their details.
-* 5. The instructor proposes a new course.
-* 6. The system displays the course proposal form.
-* 7. The instructor enters the course name and description.
-* 8. The system confirms that the course was proposed successfully and is waiting for approval.
-Alternative scenarios:<br />
-* 8.A The instructor entered an empty course name.
-    * 8.A.1 The system informs the user that the course name is required.
-    * 8.A.2 The use case continues at step 3.
-* 8.B The instructor entered a course that already exists.
-    * 8.B.1 The system informs the user that the course already exists.
-    * 8.B.2 The use case continues at step 3.
-* 8.C The user entered an empty course description.
-    * 8.C.1 The system informs the user that the course description is required.
-    * 8.C.2 The use case continues at step 3.
+__Main scenario:__<br />
+1. The instructor logs in successfully.<br />
+2. The system displays the homepage of the sport center application.<br />
+3. The instructor navigates to course settings.<br />
+4. The system displays all approved courses and their details.<br />
+5. The instructor proposes a new course.<br />
+6. The system displays the course proposal form.<br />
+7. The instructor enters the course name and description.<br />
+8. The system confirms that the course was proposed successfully and is waiting for approval.<br />
+__Alternative scenarios:__<br />
+8.A The instructor entered an empty course name.<br />
+* 8.A.1 The system informs the user that the course name is required.
+* 8.A.2 The use case continues at step 3.
+8.B The instructor entered a course that already exists.<br />
+* 8.B.1 The system informs the user that the course already exists.
+* 8.B.2 The use case continues at step 3.
+8.C The user entered an empty course description.<br />
+* 8.C.1 The system informs the user that the course description is required.
+* 8.C.2 The use case continues at step 3.
 
-ID: UC4<br />
+__ID: UC4__<br />
 Title: Register for a session<br />
 Description: A customer registers for a session<br />
 Actor: A customer<br />
-Main scenario:
-* 1. The customer logs into the application successfully.
-* 2. The system displays the list of courses.
-* 3. The customer selects a specific course.
-* 4. The system displays the list of sessions for the course.
-* 5. The customer registers for a session of the course.
-* 6. The system indicates that the user registered for the session successfully. 
+__Main scenario:__<br />
+1. The customer logs into the application successfully.<br />
+2. The system displays the list of courses.<br />
+3. The customer selects a specific course.<br />
+4. The system displays the list of sessions for the course.<br />
+5. The customer registers for a session of the course.<br />
+6. The system indicates that the user registered for the session successfully. <br />
 Alternative scenarios:<br />
-* 5.A The customer tries to register for a session that is full.
+* 5.A The customer tries to register for a session that is full.<br />
     * 5.A.1 The system informs the customer that there is no space left in the session.
     * 5.A.2 The use case continues at step 4.
-* 5.B The customer tries to register for a session that is cancelled.
+* 5.B The customer tries to register for a session that is cancelled.<br />
     * 5.B.1 The system informs the customer that the session was cancelled.
     * 5.B.2 The use case continues at step 4.
-* 5.C The customer tries to register for a session that they are already registered in.
+* 5.C The customer tries to register for a session that they are already registered in.<br />
     * 5.C.1 The system informs the customer that they are already registered in that session.
     * 5.C.2 The use case continues at step 4.
-* 5.D The customer tries to register for a session without setting their billings details.
+* 5.D The customer tries to register for a session without setting their billings details.<br />
     * 5.D.1 The system informs the customer that they cannot register without setting their billing details.
     * 5.D.2 The use case continues at step 4.
 
-ID: UC5<br />
+__ID: UC5__<br />
 Title: Supervise a session<br />
 Description: An instructor proposes to supervise a session.<br />
 Actor: An instructor<br />
-Main scenario:<br />
-* 1. The instructor logs into the application successfully.
-* 2. The system displays the list of courses.
-* 3. The instructor selects a specific course.
-* 4. The system displays the list of sessions for that course.
-* 5. The instructor selects a specific session.
-* 6. The instructor proposes to supervise that session.
-* 7. The system indicates that the instructor can successfully supervise the session.
-Alternative scenarios:<br />
-* 6.A The instructor proposes to supervise a session that is cancelled.
-    * 6.A.1 The system informs the instructor that the session was cancelled.
-    * 6.A.2 The use case continues at step 4.
-* 6.B The instructor proposes to supervise a course that they are already an instructor for.
-    * 6.B.1 The system informs the user that they are already an instructor in that session.
-    * 6.B.2 The use case continues at step 4.
+__Main scenario:__<br />
+1. The instructor logs into the application successfully.<br />
+2. The system displays the list of courses.<br />
+3. The instructor selects a specific course.<br />
+4. The system displays the list of sessions for that course.<br />
+5. The instructor selects a specific session.<br />
+6. The instructor proposes to supervise that session.<br />
+7. The system indicates that the instructor can successfully supervise the session.<br />
+__Alternative scenarios:__<br />
+6.A The instructor proposes to supervise a session that is cancelled.
+* 6.A.1 The system informs the instructor that the session was cancelled.
+* 6.A.2 The use case continues at step 4.
+6.B The instructor proposes to supervise a course that they are already an instructor for.
+* 6.B.1 The system informs the user that they are already an instructor in that session.
+* 6.B.2 The use case continues at step 4.
 
-ID: UC6<br />
+__ID: UC6__<br />
 Title: View course details<br />
 Description: A customer views a specific c details<br />
 Actor: A customer<br />
-Main scenario:<br />
-* 1. The customer logs in successfully.
-* 2. The customer navigates to the courses pages.
-* 3. The system displays the list of courses currently offered.
-* 4. The customer selects a specific course.
-* 5. The system displays the overall information of the course and a list of its sessions.
-* 6. The customer clicks on a specific session.
-* 7. The system displays details specific to the selected session.
+__Main scenario:__<br />
+1. The customer logs in successfully.<br />
+2. The customer navigates to the courses pages.<br />
+3. The system displays the list of courses currently offered.<br />
+4. The customer selects a specific course.<br />
+5. The system displays the overall information of the course and a list of its sessions.<br />
+6. The customer clicks on a specific session.<br />
+7. The system displays details specific to the selected session.<br />
 
 ## Domain Model
 ### Class Diagram
