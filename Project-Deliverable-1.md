@@ -50,8 +50,10 @@ Alternative scenarios:
 ** 4c.3) The use case continues at step 3.
 
 ## Domain Model
-Class Diagram
-Key decision
+### Class Diagram
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/114089484/0c2ab4a1-53a6-4a1a-8d5c-a73510080718)
+
+### Key decisions
 
 ## Testing documentation
 (testing summary, required configs
