@@ -20,7 +20,7 @@
 * NR.5 - The system shall not use more than 300 MB of memory on an end user's computer at any time.
 
 ## Use-Case Diagrams
-### Use-Case Diagram 1: 
+### Use-Case Diagram 1: Customer register for a session
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bf2a6598-bf70-4979-b5ac-a56c055f66c8)
 
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/bda1b1b4-6e05-41ad-80d6-07f4814e1852)
