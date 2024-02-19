@@ -27,6 +27,11 @@ __GitHub Username:__ Anji00<br/>
 __Year and Major:__ U2 Computer Engineering<br/>
 __Roles and Responsibilities:__ I worked on some of the persistance tests along with formulating the requirements, use case diagrams, specifications. In the next deliverables, I will be doing front-end and back-end.<br/>
 <br/>
-
+__Name:__ Émilia Gagné<br/>
+__GitHub Username:__ EmiliaGagne<br/>
+__Year and Major:__ U2 Computer Engineering<br/>
+__Roles and Responsibilities:__ I worked on defining the requirement, did one use case scenario, and developed the persistence test suite. In the next deliverables, I will be mostly doing back-end.<br/>
+<br/>
 # Scope of Project
+This application supports the main tasks related to a sport center needs, such as customer registration, adding new classes and sessions, managing instructors, and updating schedules. All functionality of the system will be accessible via the web frontend by customers, owner, and instructors. External systems or services will not be integrated.
 
