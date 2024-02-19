@@ -38,7 +38,8 @@ __Main scenario:__<br />
 2. The system displays the login form.<br />
 3. The user enters their username and password.<br />
 4. The system displays the homepage of the sport centre application.<br />
-Alternative scenarios:<br />
+
+__Alternative scenarios:__<br />
 4.A The user entered a username that does not exist in the system.<br />
 * 4.A.1 The system informs the user that they entered an invalid username.
 * 4.A.2 The use case continues at step 3.
@@ -63,6 +64,7 @@ __Main scenario:__<br />
 6. The system asks the owner if they want to approve or disapprove the course.<br />
 7. The owner approves the selected course.<br />
 8. The system updates the status of the course to "Approved".<br />
+
 __Alternative scenarios:__<br />
 7.A The owner disapproves the selected course.<br />
 * 7.A.1 The system updates the status of the course to "Disapproved".
@@ -83,6 +85,7 @@ __Main scenario:__<br />
 6. The system displays the course proposal form.<br />
 7. The instructor enters the course name and description.<br />
 8. The system confirms that the course was proposed successfully and is waiting for approval.<br />
+
 __Alternative scenarios:__<br />
 8.A The instructor entered an empty course name.<br />
 * 8.A.1 The system informs the user that the course name is required.
@@ -105,7 +108,8 @@ __Main scenario:__<br />
 4. The system displays the list of sessions for the course.<br />
 5. The customer registers for a session of the course.<br />
 6. The system indicates that the user registered for the session successfully. <br />
-Alternative scenarios:<br />
+
+__Alternative scenarios:__<br />
 * 5.A The customer tries to register for a session that is full.<br />
     * 5.A.1 The system informs the customer that there is no space left in the session.
     * 5.A.2 The use case continues at step 4.
@@ -131,6 +135,7 @@ __Main scenario:__<br />
 5. The instructor selects a specific session.<br />
 6. The instructor proposes to supervise that session.<br />
 7. The system indicates that the instructor can successfully supervise the session.<br />
+
 __Alternative scenarios:__<br />
 6.A The instructor proposes to supervise a session that is cancelled.
 * 6.A.1 The system informs the instructor that the session was cancelled.
