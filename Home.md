@@ -19,6 +19,11 @@ __Year and Major:__ U2 Software Engineering<br/>
 __Roles and Responsibilities:__ I participated in the wiki documentation of the requirements and fixed the domain model generated files. I also contributed to the persistence tests and reviews of PR. In the next deliverables, I will help with the front-end and the back-end. <br/>
 <br/>
 <br/>
+__Name:__ James Luu<br/>
+__GitHub Username:__ Jamesluu0917<br/>
+__Year and Major:__ U2 Software Engineering<br/>
+__Roles and Responsibilities:__ I mainly worked on the wiki documentation for Deliverable 1, and helped with the JPA and test implementation. In the next deliverables, I will be working on the backend development.<br/>
+<br/>
 
 # Scope of Project
 
