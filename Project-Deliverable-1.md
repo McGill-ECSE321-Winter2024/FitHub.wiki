@@ -189,10 +189,10 @@ With each object, we very that the ids were saved properly by saving the object 
 Additionally, we also verify that any referenced objects also preserve their attributes and their ids within the different database tables.
 
 ### Required Configs
-The application properties config:
+The application properties configure the project to use the Postgres database "sportcenter" with the default port 5432 and with the password "sportcenter"
 
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/44a71b8d-927e-4de7-901b-78f15e7664d9)
-This configures the project to use the Postgres database "sportcenter" with the default port 5432 and with the password "sportcenter"
+
 
 In order to check if the project was able to build successfully using Gradle, we ran the following command:
 <img width="687" alt="lol" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/a9409196-2f85-45da-8efd-57326c83eb41">
