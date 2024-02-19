@@ -1,6 +1,6 @@
 Welcome to the project-group-12 wiki!
 
-#Team Introduction
+# Team Introduction
 
-#Scope of Project
+# Scope of Project
 
