@@ -2,10 +2,10 @@ Welcome to the project-group-12 wiki!
 
 # Team Introduction
 
-__Name:__Sahar Fathi<br/>
-__GitHub Username:__fathisahar<br/>
-__Year and Major:__U2 Software Engineering<br/>
-__Roles and Responsibilities:__I did the build system and dealt with generating Umple code following the UML diagram and following edits. In the next deliverables, I will be doing front-end and back-end.<br/>
+__Name:__ Sahar Fathi<br/>
+__GitHub Username:__ fathisahar<br/>
+__Year and Major:__ U2 Software Engineering<br/>
+__Roles and Responsibilities:__ I did the build system and dealt with generating Umple code following the UML diagram and following edits. In the next deliverables, I will be doing front-end and back-end.<br/>
 <br/>
 <br/>
 __Name:__ Tayba Jusab<br/>
