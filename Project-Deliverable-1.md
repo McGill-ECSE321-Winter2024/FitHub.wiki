@@ -181,4 +181,8 @@ The Owner, Instructor, and Customer classes inherit from the Account class, beca
 We added a **Difficulty** enumeration to provide predefined options for selecting the level of difficulty when creating a Course instance. A **Status** enumeration was also added to keep track of the approval status of a proposed Course.
 
 ## Testing documentation
-(testing summary, required configs
+We have developed a test suite in order to verify that our database connections work and that the references between objects will also persist in the database. This was done by verifying the links between each object and its attributes. 
+
+With each object, we very that the ids were saved properly by saving the object to the database and then reading from the database (with the methods "findBy") using same id to verify the object was saved accordingly. 
+
+Additionally, we also verify that any referenced objects also preserve their attributes and their ids within the different database tables. 
