@@ -181,11 +181,21 @@ The Owner, Instructor, and Customer classes inherit from the Account class, beca
 We added a **Difficulty** enumeration to provide predefined options for selecting the level of difficulty when creating a Course instance. A **Status** enumeration was also added to keep track of the approval status of a proposed Course.
 
 ## Testing documentation
+### Testing Summary
 We have developed a test suite in order to verify that our database connections work and that the references between objects will also persist in the database. This was done by verifying the links between each object and its attributes. 
 
 With each object, we very that the ids were saved properly by saving the object to the database and then reading from the database (with the methods "findBy") using same id to verify the object was saved accordingly. 
 
 Additionally, we also verify that any referenced objects also preserve their attributes and their ids within the different database tables.
 
+### Required Configs
 In order to check if the project was able to build successfully using Gradle, we ran the following command:
 <img width="687" alt="lol" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/a9409196-2f85-45da-8efd-57326c83eb41">
+
+To run the tests, we used two methods. The first one being to run a command in the terminal.
+1) Through the terminal by running ```gradle clean test```.
+<img width="1009" alt="Screenshot 2024-02-18 at 9 07 27 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/7706daad-dba1-477e-92f0-9e61ec6b472f">
+
+2) Through the Visual Studio Code GUI
+<img width="328" alt="Screenshot 2024-02-18 at 9 00 49 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/5b4bc4a7-59ae-42d3-92aa-b267e95c7ebf">
+
