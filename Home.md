@@ -13,7 +13,7 @@ __GitHub Username:__ TJusab<br/>
 __Year and Major:__ U2 Software Engineering<br/>
 __Roles and Responsibilities:__ I worked on the documentation for the wiki for Deliverable 1. For the upcoming deliverables, I will be working on the UI/UX design and front end development.<br/>
 <br/>
-__Name:__<br/>
+__Name:__Julia B.Grenier<br/>
 __GitHub Username:__ julia-b-grenier<br/>
 __Year and Major:__ U2 Software Engineering<br/>
 __Roles and Responsibilities:__ I participated in the wiki documentation of the requirements and fixed the domain model generated files. I also contributed to the persistence tests and reviews of PR. In the next deliverables, I will help with the front-end and the back-end. <br/>
