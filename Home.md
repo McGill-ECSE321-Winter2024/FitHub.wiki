@@ -22,6 +22,11 @@ __GitHub Username:__ Jamesluu0917<br/>
 __Year and Major:__ U2 Software Engineering<br/>
 __Roles and Responsibilities:__ I mainly worked on the wiki documentation for Deliverable 1, and helped with the JPA and test implementation. In the next deliverables, I will be working on the backend development.<br/>
 <br/>
+__Name:__ Anjali Singhal<br/>
+__GitHub Username:__ Anji00<br/>
+__Year and Major:__ U2 Computer Engineering<br/>
+__Roles and Responsibilities:__ I worked on some of the persistance tests along with formulating the requirements, use case diagrams, specifications. In the next deliverables, I will be doing front-end and back-end.<br/>
+<br/>
 
 # Scope of Project
 
