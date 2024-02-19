@@ -16,7 +16,7 @@ __Roles and Responsibilities:__ I worked on the documentation for the wiki for D
 __Name:__<br/>
 __GitHub Username:__ julia-b-grenier<br/>
 __Year and Major:__ U2 Software Engineering<br/>
-__Roles and Responsibilities:__ I participated in the wiki documentation of the requirements and fixed the domain model generated files. I also contributed to the persistence tests and reviews of PR. In the next deliverables, I will be help with the front-end and the back-end. <br/>
+__Roles and Responsibilities:__ I participated in the wiki documentation of the requirements and fixed the domain model generated files. I also contributed to the persistence tests and reviews of PR. In the next deliverables, I will help with the front-end and the back-end. <br/>
 <br/>
 <br/>
 
