@@ -3,14 +3,14 @@
 ### Functional Requirements
 * FR.1 - The system shall allow for three types of user accounts: customer, instructor, and owner.
 * FR.2 - The system shall allow customers to register for courses.
-* FR.3 - The system shall allow the instructor accounts to propose new courses.
-* FR.4 - The system shall allow the owner account to update the schedule of all sessions.
-* FR.5 - The system shall allow the instructor accounts to update the schedule of the sessions they supervise.
-* FR.6 - The system shall allow the instructor accounts to propose to supervise a session.
-* FR.7 - The system shall allow the owner account to approve or disapprove newly proposed courses.
-* FR.8 - The system shall allow the owner account to update the opening hours of the sport center.
-* FR.9 - The system shall allow the instructor accounts to see the information of the customers registered to their sessions.
-* FR.10 - The system shall allow the owner account to create instructor accounts. 
+* FR.3 - The system shall allow instructors to propose new courses.
+* FR.4 - The system shall allow the owner to update the schedule of all sessions.
+* FR.5 - The system shall allow instructors to update the schedule of the sessions they supervise.
+* FR.6 - The system shall allow instructors to propose to supervise a session.
+* FR.7 - The system shall allow the owner to approve or disapprove newly proposed courses.
+* FR.8 - The system shall allow the owner to update the opening hours of the sport center.
+* FR.9 - The system shall allow instructors to see the information of the customers registered to their sessions.
+* FR.10 - The system shall allow the owner to create instructor accounts. 
 
 ### Non Functional Requirements:
 * NR.1 - The system shall be able to handle 3000 users at the same time.
