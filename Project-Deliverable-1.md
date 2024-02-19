@@ -185,4 +185,7 @@ We have developed a test suite in order to verify that our database connections 
 
 With each object, we very that the ids were saved properly by saving the object to the database and then reading from the database (with the methods "findBy") using same id to verify the object was saved accordingly. 
 
-Additionally, we also verify that any referenced objects also preserve their attributes and their ids within the different database tables. 
+Additionally, we also verify that any referenced objects also preserve their attributes and their ids within the different database tables.
+
+In order to check if the project was able to build successfully using Gradle, we ran the following command:
+<img width="687" alt="lol" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/a9409196-2f85-45da-8efd-57326c83eb41">
