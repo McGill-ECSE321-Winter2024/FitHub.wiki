@@ -15,7 +15,7 @@
 - [ ] Once the code has been completed, make a Pull-Request (refer to steps below)
 
 ## Making a Pull-Request
-- [ ] Link PR to an existing issue in the current deliverable. 
+- [ ] Link PR to an existing issue in the current deliverable and set the status to “Waiting for approval”  
 - [ ] Link PR to the existing milestone of the current deliverable. 
 - [ ] Assign GitHub label to PR.
 - [ ] Assign PR to me. 
