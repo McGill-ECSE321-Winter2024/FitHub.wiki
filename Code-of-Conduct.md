@@ -26,6 +26,10 @@
 - [ ] Write a brief description explaining the purpose of the PR. 
 - [ ] Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
 
+## Merging a Pull-Request
+- [ ] Deletes branch after merging PR into new branch. 
+- [ ] 
+
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
 - [ ] The reviewer verifies that all conventions in the “Code Convention” have been respected. 
