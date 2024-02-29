@@ -28,7 +28,7 @@
 
 ## Merging a Pull-Request
 - [ ] Deletes branch after merging PR into new branch. 
-- [ ] 
+- [ ] Ensures that branch being merged into is not broken following the PR merge. 
 
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
