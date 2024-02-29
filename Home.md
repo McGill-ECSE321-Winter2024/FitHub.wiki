@@ -1,5 +1,7 @@
 Welcome to the project-group-12 wiki!
 
+You will be able to find the Code of Conduct which guided the development and documentation of this project on the Code of Conduct page
+
 # Team Introduction
 
 __Name:__ Sahar Fathi<br/>
