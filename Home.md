@@ -1,6 +1,6 @@
 Welcome to the project-group-12 wiki!
 
-You will be able to find the Code of Conduct which guided the development and documentation of this project on the[Code of Conduct](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Code-of-Conduct) page.
+You will be able to find the Code of Conduct which guided the development and documentation of this project on the [Code of Conduct](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Code-of-Conduct) page.
 
 # Team Introduction
 
