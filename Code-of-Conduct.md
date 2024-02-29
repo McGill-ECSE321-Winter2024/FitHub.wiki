@@ -17,7 +17,7 @@
 ## Making a Pull-Request
 - [ ] Link PR to an existing issue in the current deliverable and set the status to “Waiting for approval”  
 - [ ] Link PR to the existing milestone of the current deliverable. 
-- [ ] Link PR to the existing issue in the section Development.
+- [ ] Link PR to the existing issue in the Development section.
 - [ ] Assign GitHub label to PR.
 - [ ] Assign PR to me. 
 - [ ] Assign at least one member as a reviewer of my PR. 
