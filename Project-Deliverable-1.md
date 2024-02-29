@@ -2,7 +2,7 @@
 ## Requirements
 ### Functional Requirements
 * FR.1 - The system shall allow for three types of user accounts: customer, instructor, and owner.
-* FR.2 - The system shall allow customers to register for a session.
+* FR.2 - The system shall allow customers to register for sessions.
 * FR.3 - The system shall allow instructors to propose new courses.
 * FR.4 - The system shall allow the owner to update the schedule of all sessions.
 * FR.5 - The system shall allow instructors to update the schedule of the sessions they supervise.
