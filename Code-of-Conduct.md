@@ -41,8 +41,10 @@ My code respects [Java Convention](https://google.github.io/styleguide/javaguide
 - [ ] Methods’ name are camel case. (Ex: findId())
 - [ ] Brackets:
 <img width="431" alt="Screenshot 2024-02-29 at 11 11 49 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/4652aca9-6e7a-4977-97bd-1a8e56f36d75">
+
 - [ ] There are block JavaDoc comments for persistence layer methods.
 <img width="558" alt="Screenshot 2024-02-29 at 11 12 11 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/a3fa3dff-f589-41e7-a1cc-88f40219768e">
+
 - [ ] There are comments for nontrivial code blocks. 
 - [ ] Code is free from unused variables and unused imports.
 - [ ] Methods are not too long (approx. 20 lines).
