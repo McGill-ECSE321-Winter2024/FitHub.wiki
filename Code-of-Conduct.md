@@ -1,17 +1,18 @@
 # Code of Conduct
 
 ## Making Issues
-Create issues at the beginning of the sprint.
-Assign issues to the current project milestone based on its deliverable number.
-Assign issues to an appropriate label.
-Assign issues to one or more people.
-Tag the assignee(s) into the discord chat to inform them of the issue.
-Follow this naming convention for the issue: D#-IS: Verb + Subject  
-Example: D2-IS: Add the code of conduct to the wiki
-Start Work On An Issue
-Create a branch with the exact name as the issue
-Commit and push to that branch only for that specific issue
-Once the code has been completed, make a Pull-Request (refer to steps below)
+[] Create issues at the beginning of the sprint.
+[] Assign issues to the current project milestone based on its deliverable number.
+[] Assign issues to an appropriate label.
+[] Assign issues to one or more people.
+[] Tag the assignee(s) into the discord chat to inform them of the issue.
+[] Follow this naming convention for the issue: D#-IS: Verb + Subject  
+ - Example: D2-IS: Add the code of conduct to the wiki
+
+## Start Work On An Issue
+[] Create a branch with the exact name as the issue
+[] Commit and push to that branch only for that specific issue
+[] Once the code has been completed, make a Pull-Request (refer to steps below)
 
 ## Making a Pull-Request
 Link PR to an existing issue in the current deliverable. 
