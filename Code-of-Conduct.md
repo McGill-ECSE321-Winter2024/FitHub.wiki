@@ -1,50 +1,50 @@
 # Code of Conduct
 
 ## Making Issues
-[] Create issues at the beginning of the sprint.
-[] Assign issues to the current project milestone based on its deliverable number.
-[] Assign issues to an appropriate label.
-[] Assign issues to one or more people.
-[] Tag the assignee(s) into the discord chat to inform them of the issue.
-[] Follow this naming convention for the issue: D#-IS: Verb + Subject  
- - Example: D2-IS: Add the code of conduct to the wiki
+- [ ] Create issues at the beginning of the sprint.
+- [ ] Assign issues to the current project milestone based on its deliverable number.
+- [ ] Assign issues to an appropriate label.
+- [ ] Assign issues to one or more people.
+- [ ] Tag the assignee(s) into the discord chat to inform them of the issue.
+- [ ] Follow this naming convention for the issue: D#-IS: Verb + Subject  
+- [ ] Example: D2-IS: Add the code of conduct to the wiki
 
 ## Start Work On An Issue
-[] Create a branch with the exact name as the issue
-[] Commit and push to that branch only for that specific issue
-[] Once the code has been completed, make a Pull-Request (refer to steps below)
+- [ ] Create a branch with the exact name as the issue
+- [ ] Commit and push to that branch only for that specific issue
+- [ ] Once the code has been completed, make a Pull-Request (refer to steps below)
 
 ## Making a Pull-Request
-Link PR to an existing issue in the current deliverable. 
-Link PR to the existing milestone of the current deliverable. 
-Assign GitHub label to PR.
-Assign PR to me. 
-Assign at least one member as a reviewer of my PR. 
-Follow this naming convention for the PR with: D#-PR: Subject + Verb.
-Example: D2-PR: Add the code of conduct to the wiki
-Write a brief description explaining the purpose of the PR. 
-Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
+- [ ] Link PR to an existing issue in the current deliverable. 
+- [ ] Link PR to the existing milestone of the current deliverable. 
+- [ ] Assign GitHub label to PR.
+- [ ] Assign PR to me. 
+- [ ] Assign at least one member as a reviewer of my PR. 
+- [ ]Follow this naming convention for the PR with: D#-PR: Subject + Verb.
+ Example: D2-PR: Add the code of conduct to the wiki
+- [ ] Write a brief description explaining the purpose of the PR. 
+- [ ] Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
 
 ## Code Reviews
-The reviewer must thoroughly review every file.
-Thereviewer verifies that all conventions in the “Code Convention” have been respected. 
-The reviewer (as well as any other reviewers) may create conversations for specific lines of code to block the merging of a PR
-The reviewer may request reviews from the PR maker.
-The reviewer (or the person who created a conversation) is THE ONLY person allowed to resolve said conversation.
-The reviewer must link the PR to the wiki page of the related deliverable
-The reviewer must leave a comment detailing why they are approving the request
+- [ ] The reviewer must thoroughly review every file.
+- [ ] The reviewer verifies that all conventions in the “Code Convention” have been respected. 
+- [ ] The reviewer (as well as any other reviewers) may create conversations for specific lines of code to block the merging of a PR
+- [ ] The reviewer may request reviews from the PR maker.
+- [ ] The reviewer (or the person who created a conversation) is THE ONLY person allowed to resolve said conversation.
+- [ ] The reviewer must link the PR to the wiki page of the related deliverable
+- [ ] The reviewer must leave a comment detailing why they are approving the request
 
 ## Code Convention
-My code respects [Java Convention](https://google.github.io/styleguide/javaguide.html) 
-Variables are written in camel case. (Ex: Account account)
-Class names have their first letter capitalized. (Ex: Account)
-Methods’ name are camel case. (Ex: findId())
-Brackets:
+- [ ] My code respects [Java Convention](https://google.github.io/styleguide/javaguide.html) 
+- [ ] Variables are written in camel case. (Ex: Account account)
+- [ ] Class names have their first letter capitalized. (Ex: Account)
+- [ ] Methods’ name are camel case. (Ex: findId())
+- [ ] Brackets:
 
-There are block JavaDoc comments for persistence layer methods.
+- [ ] There are block JavaDoc comments for persistence layer methods.
 
-There are comments for nontrivial code blocks. 
-Code is free from unused variables and unused imports.
-Methods are not too long (approx. 20 lines).
-Commit messages are of the following form: Verb + Subject (e.g. Add unit tests for successful account registration).
-Commit messages are specific, descriptive and meaningful.
+- [ ] There are comments for nontrivial code blocks. 
+- [ ] Code is free from unused variables and unused imports.
+- [ ] Methods are not too long (approx. 20 lines).
+- [ ] Commit messages are of the following form: Verb + Subject (e.g. Add unit tests for successful account registration).
+- [ ] Commit messages are specific, descriptive and meaningful.
