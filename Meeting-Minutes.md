@@ -36,3 +36,14 @@ Key design decisions:
 * Added an enum to indicate the difficulty of the classes.
 * Added an enum to indicate the status of approval of the new propose courses.
 * Billing account is composed with Customer since the Billing Account existence is tied to the Customer's existence as an attribute. 
+
+# Deliverable 1
+
+## Meeting minutes 4
+
+Date : Friday March 1st
+
+Key design decisions:
+* Decide business logic to implement.
+* Describe use cases which we should be covering with our service classes. 
+
