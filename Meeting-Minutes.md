@@ -37,7 +37,7 @@ Key design decisions:
 * Added an enum to indicate the status of approval of the new propose courses.
 * Billing account is composed with Customer since the Billing Account existence is tied to the Customer's existence as an attribute. 
 
-# Deliverable 1
+# Deliverable 2
 
 ## Meeting minutes 4
 
