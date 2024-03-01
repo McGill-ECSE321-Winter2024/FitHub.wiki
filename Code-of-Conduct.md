@@ -23,6 +23,8 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Assign PR to me. 
 - [ ] Assign at least one member as a reviewer of my PR. 
 - [ ] Follow this naming convention for the PR with: D#-PR: Subject + Verb.
+- [ ] Must link the PR to the wiki page of the related deliverable.
+- [ ] Must have no conflicts with the branch being merged into.
 
   Example: D2-PR: Add the code of conduct to the wiki.
 - [ ] Write a brief description explaining the purpose of the PR. 
@@ -35,8 +37,8 @@ Example: D2-IS: Add the code of conduct to the wiki.
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
 - [ ] The reviewer verifies that all conventions in the “Code Convention” have been respected. 
-- [ ] The reviewer must link the PR to the wiki page of the related deliverable.
 - [ ] The reviewer must leave a comment detailing why they are approving the request.
+- [ ] The reviewer must make sure there are no conflicts with the branch being merged to. 
 
 ## Code Convention
 My code respects [Java Convention](https://google.github.io/styleguide/javaguide.html).
