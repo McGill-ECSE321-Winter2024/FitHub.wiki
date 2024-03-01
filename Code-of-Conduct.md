@@ -7,6 +7,7 @@
 - [ ] Assign issues to one or more people.
 - [ ] Tag the assignee(s) into the discord chat to inform them of the issue.
 - [ ] Follow this naming convention for the issue: D#-IS: Verb + Subject. 
+
 Example: D2-IS: Add the code of conduct to the wiki.
 
 ## Start Work On An Issue
@@ -22,6 +23,7 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Assign PR to me. 
 - [ ] Assign at least one member as a reviewer of my PR. 
 - [ ] Follow this naming convention for the PR with: D#-PR: Subject + Verb.
+
   Example: D2-PR: Add the code of conduct to the wiki.
 - [ ] Write a brief description explaining the purpose of the PR. 
 - [ ] Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
