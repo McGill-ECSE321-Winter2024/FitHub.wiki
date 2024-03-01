@@ -39,7 +39,7 @@ Key design decisions:
 
 # Deliverable 2
 
-## Meeting minutes 4
+## Meeting minutes 1
 
 Date : Friday March 1st
 
