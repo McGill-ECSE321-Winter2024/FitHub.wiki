@@ -6,13 +6,13 @@
 - [ ] Assign issues to an appropriate label.
 - [ ] Assign issues to one or more people.
 - [ ] Tag the assignee(s) into the discord chat to inform them of the issue.
-- [ ] Follow this naming convention for the issue: D#-IS: Verb + Subject  
-- [ ] Example: D2-IS: Add the code of conduct to the wiki
+- [ ] Follow this naming convention for the issue: D#-IS: Verb + Subject. 
+Example: D2-IS: Add the code of conduct to the wiki.
 
 ## Start Work On An Issue
-- [ ] Create a branch with the exact name as the issue
-- [ ] Commit and push to that branch only for that specific issue
-- [ ] Once the code has been completed, make a Pull-Request (refer to steps below)
+- [ ] Create a branch with the exact name as the issue.
+- [ ] Commit and push to that branch only for that specific issue.
+- [ ] Once the code has been completed, make a Pull-Request (refer to steps below).
 
 ## Making a Pull-Request
 - [ ] Link PR to an existing issue in the current deliverable and set the status to “Waiting for approval”  
@@ -33,17 +33,14 @@
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
 - [ ] The reviewer verifies that all conventions in the “Code Convention” have been respected. 
-- [ ] The reviewer (as well as any other reviewers) may create conversations for specific lines of code to block the merging of a PR
-- [ ] The reviewer may request reviews from the PR maker.
-- [ ] The reviewer (or the person who created a conversation) is THE ONLY person allowed to resolve said conversation.
-- [ ] The reviewer must link the PR to the wiki page of the related deliverable
-- [ ] The reviewer must leave a comment detailing why they are approving the request
+- [ ] The reviewer must link the PR to the wiki page of the related deliverable.
+- [ ] The reviewer must leave a comment detailing why they are approving the request.
 
 ## Code Convention
-My code respects [Java Convention](https://google.github.io/styleguide/javaguide.html) 
-- [ ] Variables are written in camel case. (Ex: Account account)
-- [ ] Class names have their first letter capitalized. (Ex: Account)
-- [ ] Methods’ name are camel case. (Ex: findId())
+My code respects [Java Convention](https://google.github.io/styleguide/javaguide.html).
+- [ ] Variables are written in camel case. (Ex: Account account).
+- [ ] Class names have their first letter capitalized. (Ex: Account).
+- [ ] Methods’ name are camel case. (Ex: findId()).
 - [ ] Brackets:
 <img width="431" alt="Screenshot 2024-02-29 at 11 11 49 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/4652aca9-6e7a-4977-97bd-1a8e56f36d75">
 
