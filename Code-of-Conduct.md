@@ -22,7 +22,7 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Assign PR to me. 
 - [ ] Assign at least one member as a reviewer of my PR. 
 - [ ] Follow this naming convention for the PR with: D#-PR: Subject + Verb.
-  Example: D2-PR: Add the code of conduct to the wiki
+  Example: D2-PR: Add the code of conduct to the wiki.
 - [ ] Write a brief description explaining the purpose of the PR. 
 - [ ] Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
 
