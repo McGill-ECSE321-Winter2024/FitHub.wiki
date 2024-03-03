@@ -1,7 +1,6 @@
 # Code of Conduct
 
 ## Making Issues
-- [ ] Create issues at the beginning of the sprint.
 - [ ] Assign issues to the current project milestone based on its deliverable number.
 - [ ] Assign issues to an appropriate label.
 - [ ] Assign issues to one or more people.
