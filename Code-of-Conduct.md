@@ -2,7 +2,7 @@
 
 ## Making Issues
 - [ ] Assign issues to the current project milestone based on its deliverable number.
-- [ ] Assign issues to an appropriate label.
+- [ ] Assign issues to at least one appropriate label.
 - [ ] Assign issues to one or more people.
 - [ ] Tag the assignee(s) into the discord chat to inform them of the issue.
 - [ ] Follow this naming convention for the issue: D#-IS: Verb + Subject. 
