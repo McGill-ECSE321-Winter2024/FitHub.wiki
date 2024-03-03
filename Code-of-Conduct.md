@@ -30,8 +30,8 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Copy and paste link of the created PR in the #pull-requests channel on the team discord. 
 
 ## Merging a Pull-Request
-- [ ] Deletes branch after merging PR into new branch. 
-- [ ] Ensures that branch being merged into is not broken following the PR merge. 
+- [ ] Delete branch after merging PR into new branch. 
+- [ ] Ensure that branch being merged into is not broken following the PR merge. 
 
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
