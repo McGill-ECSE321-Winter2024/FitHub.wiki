@@ -22,7 +22,7 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Assign PR to me. 
 - [ ] Assign at least one member as a reviewer of my PR. 
 - [ ] Follow this naming convention for the PR with: D#-PR: Subject + Verb.
-- [ ] Must link the PR to the wiki page of the related deliverable.
+- [ ] Must link the PR and associated issue to the wiki page of the related deliverable.
 - [ ] Must have no conflicts with the branch being merged into.
 
   Example: D2-PR: Add the code of conduct to the wiki.
