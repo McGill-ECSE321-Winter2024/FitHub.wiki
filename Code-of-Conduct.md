@@ -32,6 +32,7 @@ Example: D2-IS: Add the code of conduct to the wiki.
 ## Merging a Pull-Request
 - [ ] Delete branch after merging PR into new branch. 
 - [ ] Ensure that branch being merged into is not broken following the PR merge. 
+- [ ] Close the issue associated with the PR if completed. 
 
 ## Code Reviews
 - [ ] The reviewer must thoroughly review every file.
