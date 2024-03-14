@@ -15,6 +15,7 @@ Example: D2-IS: Add the code of conduct to the wiki.
 - [ ] Once the code has been completed, make a Pull-Request (refer to steps below).
 
 ## Making a Pull-Request
+- [ ] Merge deliverable branch into your branch before making a PR to ensure functionality is kept. 
 - [ ] Link PR to an existing issue in the current deliverable and set the status to “Waiting for approval”  
 - [ ] Link PR to the existing milestone of the current deliverable. 
 - [ ] Link PR to the existing issue in the Development section.
