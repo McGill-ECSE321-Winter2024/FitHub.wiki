@@ -13,9 +13,10 @@ Link to Issues List of Deliverable 2
 
 # Fix following the Deliverable 1 feedback
 - In Deliverable 1, we lost points due to failure to run tests. We were missing some gradle and gradlew files
-- This was fixed in this deliverable
+- This was fixed in this deliverable by regenerating the build files
 
 # Run the unit and integration tests
 `cd sportcenter`
+
 `./gradlew clean build --refresh-dependencies`
 
