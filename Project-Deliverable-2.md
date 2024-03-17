@@ -13,7 +13,8 @@ Link to Issues List of Deliverable 2
 
 # Fix following the Deliverable 1 feedback
 - In Deliverable 1, we lost points due to failure to run tests. We were missing some gradle and gradlew files
-- This was fixed in this deliverable by regenerating the build files
+- This was fixed in this deliverable by regenerating the build files ([Issue](https://github.com/McGill-ECSE321-Winter2024/project-group-12/issues/88))
+
 
 # Run the unit and integration tests
 `cd sportcenter`
