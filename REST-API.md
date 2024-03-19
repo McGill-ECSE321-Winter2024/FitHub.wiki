@@ -10,7 +10,8 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Account Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
-| GET | /sesssions/{sid} | Find a session with given Id | @PathVariable int sid | Success:<br>FOUND + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
+| GET | /sessions/{sid} | Find a session with given Id | @PathVariable int sid | Success:<br>FOUND + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
+| GET | /sessions | Find all sessions | void | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 
 
 # Session Controller
