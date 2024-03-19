@@ -1,38 +1,38 @@
 This section provides brief documentation for each of our RESTful service endpoints.
 
-### Sport Center Controller
+# Sport Center Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | POST   | /sportCenter  | Creates a new<br>sport center | @RequestBody<br>SportCenterDTO sportCenterDTO | Success:<br>OK + SportCenterDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | PUT    | /sportCenter  | Changes the opening<br>time, closing time and<br>address of the sport<br>center | @RequestBody<br>SportCenterDTO sportCenterDTO | Success:<br>OK + SportCenterDTO<br><br>Failure:<br>BAD_REQUEST + error message|
 | DELETE | /sportCenter  | Deletes a sport center | @RequestBody<br>SportCenterDTO sportCenterDTO | Success:<br>OK<br><br>Failure:<br>BAD_REQUEST |
 
-### Account Controller
+# Account Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
 
-### Session Controller
+# Session Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
 
-### Course Controller
+# Course Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
 
-### Location Controller
+# Location Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
 
-### Registration Controller
+# Registration Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
 
-### Billing Account Controller
+# Billing Account Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | - | - | - | - | - |
