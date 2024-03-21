@@ -10,6 +10,26 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Account Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
+| GET | /accounts | Get all accounts | - | Success:<br>OK + AccountListDTO or NO_CONTENT + AccountListDTO<br><br>Failure:<br>BAD_REQUEST|
+| GET | /customers | Get all customers | - | OK + AccountListDTO or NO_CONTENT + AccountListDTO<br><br>Failure:<br>BAD_REQUEST|
+| GET | /customers/{id} | Get a specific customer | @PathVariable Integer id | Success:<br>FOUND + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| POST | /customers | Create a new customer | @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| PUT | /customers/{id} | Update a specific customer | @PathVariable Integer id, @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| DELETE | /customers/{id} | Delete a specific customer | @PathVariable Integer id | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND|
+| GET | /instructors | Get all instructors | - | OK + AccountListDTO or NO_CONTENT + AccountListDTO<br><br>Failure:<br>BAD_REQUEST|
+| GET | /instructors/{id} | Get a specific instructor | @PathVariable Integer id | Success:<br>FOUND + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| POST | /instructors | Create a new instructor | @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| PUT | /instructors/{id} | Update a specific instructor | @PathVariable Integer id, @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| DELETE | /instructors/{id} | Delete a specific instructor | @PathVariable Integer id | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND|
+| GET | /owners | Get all owners | - | OK + AccountListDTO or NO_CONTENT + AccountListDTO<br><br>Failure:<br>BAD_REQUEST|
+| GET | /owners/{id} | Get a specific owner | @PathVariable Integer id | Success:<br>FOUND + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| POST | /owners | Create a new owner | @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| PUT | /owners/{id} | Update a specific owner | @PathVariable Integer id, @RequestBody AccountRequestDTO | Success:<br>CREATED + AccountResponseDTO<br><br>Failure:<br>BAD_REQUEST|
+| DELETE | /owners/{id} | Delete a specific owner | @PathVariable Integer id | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND|
+
+# Session Controller
+| Type | URL | Description | Parameters | Operation |
+| --- | --- | --- | --- | --- |
 | GET | /sessions/{sid} | Find a session with given Id | @PathVariable int sid | Success:<br>FOUND + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /sessions | Find all sessions | void | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /sessions/instructors/{iId} | Find all sessions supervised by an instructor | @PathVariable int iId | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
@@ -20,11 +40,6 @@ This section provides brief documentation for each of our RESTful service endpoi
 | PUT | /sessions/{sId}/instructors/{iId} | Update the supervisor of a session | @PathVariable int iId, @PathVariable int lId | Success:<br>ACCEPTED + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | DELETE | /sessions/{id} | Cancel a session | @PathVariable int id | Success:<br>204 NO_CONTENT <br><br>Failure:<br>BAD_REQUEST + error message |
 
-
-# Session Controller
-| Type | URL | Description | Parameters | Operation |
-| --- | --- | --- | --- | --- |
-| - | - | - | - | - |
 
 # Course Controller
 | Type | URL | Description | Parameters | Operation |
