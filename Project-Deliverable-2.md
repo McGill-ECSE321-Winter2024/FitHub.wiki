@@ -2,7 +2,7 @@
 See [REST API](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/REST-API).
 
 # Testing Plan & Results
-See [Software Quality Assurance Plan](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Software-Quality-Assurance-Plan-&-Report).
+See [Software Quality Assurance Plan & Report](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Software-Quality-Assurance-Plan-&-Report).
 
 (images to be moved to QA plan/report)
 
