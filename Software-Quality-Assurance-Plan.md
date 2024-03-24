@@ -12,9 +12,9 @@ For each of our business methods implemented in the backend, we aim to reach a t
 Integration tests were created for each of the controllers to ensure that they work as intended. All POST, PUT, GET and DELETE endpoints were tested for every controller (except for SportCenterController which only has GET and PUT), with test cases including successful and unsuccessful requests. Integration Testing was also done using Swagger, by sending requests to the local host.
 
 ## Code Convention and Code of Conduct
-A code of conduct and a code convention were created to ensure consistency
+A [code of conduct](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Code-of-Conduct#code-of-conduct) was created to help manage the project and provide a set of rules that should be followed throughout the process of code development, including making issues, starting work on an issue and making/reviewing/merging a pull request. It also includes a code convention to that everyone follows to increase readability and consistency when writing our code.
 
-## Code Review
+## Code Reviews
 Pull requests were required for every change being pushed to our deliverable branch. After creating a pull request, at least one member of the team needed to review thoroughly the changes added, and would request new changes if necessary or approve the request. No pull request would be merged before all conversations are resolved and the assignee gets the approval to merge. Code reviews were mostly done asynchronously by adding comments in between code and communicating on discord when needed.
 
 # Testing Report
@@ -25,3 +25,6 @@ After implementing all our tests, we were able to reach a test coverage of xx%, 
 [insert image showing code coverage]
 
 As shown above, we were able to reach our target code coverage of 70%.
+
+## Integration Testing of REST Controller
+For detailed results of the integration testing, see REST Controller Integration Test.
