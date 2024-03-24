@@ -3,23 +3,25 @@ The Software Quality Assurance Plan provides an approach to ensure the quality o
 # Testing Plan
 
 ## Test Coverage Criteria
-
+For each of our business methods implemented in the backend, we aim to reach a total code coverage of 70%. To achieve this goal, we plan on developing many unit tests on all of our service class methods that will cover both successful and unsuccessful scenarios of execution.
 
 ## Unit Testing Approach
 
 
 ## Integration Testing of REST Controller
-
+Integration tests were created for each of the controllers to ensure that they work as intended. All POST, PUT, GET and DELETE endpoints were tested for every controller (except for SportCenterController which only has GET and PUT), with test cases including successful and unsuccessful requests. Integration Testing was also done using Swagger, by sending requests to the local host.
 
 ## Code Convention and Code of Conduct
-
+A code of conduct and a code convention were created to ensure consistency
 
 ## Code Review
+Pull requests were required for every change being pushed to our deliverable branch. After creating a pull request, at least one member of the team needed to review thoroughly the changes added, and would request new changes if necessary or approve the request. No pull request would be merged before all conversations are resolved and the assignee gets the approval to merge. Code reviews were mostly done asynchronously by adding comments in between code and communicating on discord when needed.
 
 # Testing Report
 
 ## Code Coverage
+After implementing all our tests, we were able to reach a test coverage of xx%, which is close to our goal of 70% that we had set beforehand. The remaining 30% of code that was not covered was mainly due to the limited time we had, so we had to manage our time and focus on the most important parts of the testing. As it is realistically challenging to cover every branch condition (e.g. in if/else statements) in all of our methods, we decided to better use our time on more important test cases that would ensure that the application works as intended instead of creating some tests that wouldn't be very useful. Despite the limited coverage, we still managed to cover a significant part of our methods.
 
+[insert image showing code coverage]
 
-## Branch Coverage
-
+As shown above, we were able to reach our target code coverage of 70%.
