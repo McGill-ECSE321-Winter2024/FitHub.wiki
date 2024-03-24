@@ -27,4 +27,4 @@ After implementing all our tests, we were able to reach a test coverage of xx%, 
 As shown above, we were able to reach our target code coverage of 70%.
 
 ## Integration Testing of REST Controller
-For detailed results of the integration testing, see REST Controller Integration Test.
+For detailed results of the integration testing, see [REST Controller Integration Test](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/REST-Controller-Integration-Test).
