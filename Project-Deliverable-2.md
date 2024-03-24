@@ -1,9 +1,10 @@
 # REST API Documentation
 See [REST API](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/REST-API).
 
-# Testing Plan
+# Testing Plan & Results
+See [Software Quality Assurance Plan](https://github.com/McGill-ECSE321-Winter2024/project-group-12/wiki/Software-Quality-Assurance-Plan-&-Report).
 
-## Results
+(images to be moved to QA plan/report)
 
 AccountService and Controller coverage:
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/95f75049-95d4-48aa-951a-4aa3fc813b90)
@@ -11,7 +12,7 @@ AccountService and Controller coverage:
 
 # Key Decisions
 
-Link to Issues List of Deliverable 2
+- Link to Issues List of Deliverable 2
 
 
 # Fix following the Deliverable 1 feedback
@@ -20,6 +21,9 @@ Link to Issues List of Deliverable 2
 
 
 # Run the unit and integration tests
+
+From the terminal, run the following commands in order, which will then show the total test coverage for each service and controller.
+
 `cd sportcenter`
 
 `./gradlew clean build --refresh-dependencies`
