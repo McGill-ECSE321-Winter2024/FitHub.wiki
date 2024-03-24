@@ -31,7 +31,7 @@ This section provides brief documentation for each of our RESTful service endpoi
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | GET | /sessions/{sid} | Find a session with given Id | @PathVariable int sid | Success:<br>FOUND + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| GET | /sessions | Find all sessions | void | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
+| GET | /sessions | Find all sessions | - | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /sessions/instructors/{iId} | Find all sessions supervised by an instructor | @PathVariable int iId | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /sessions/courses/{cId} | Find all sessions linked to a specified course | @PathVariable int cId | Success:<br>OK + SessionListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | POST | /sessions/{iId}/{cId}/{lId} | Create a session | @RequestBody SessionRequestDTO session, @PathVariable int iId, @PathVariable int cId, @PathVariable int lId | Success:<br>CREATED + SessionResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
@@ -60,7 +60,7 @@ This section provides brief documentation for each of our RESTful service endpoi
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | GET | /billing-accounts/{id} | Find a billing account with given Id | @PathVariable int id | Success:<br>FOUND + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| GET | /billing-accounts | Find all billing accounts | void | Success:<br>OK+ BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
+| GET | /billing-accounts | Find all billing accounts | - | Success:<br>OK+ BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /customers/{cId}/billing-accounts | Find all billing accounts of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | GET | /customers/{cId}/billing-account | Find the default billing account of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
 | POST   | /customers/{cId}/billing-accounts | Creates a new<br>billing account | @RequestBody BillingAccountRequestDTO account, @PathVariable int cId| Success:<br>CREATED + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
