@@ -44,7 +44,11 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Course Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
-| - | - | - | - | - |
+| GET | /courses/ | Find a course/courses based on an id, name, difficulty or status| @RequestParam | Success:<br>FOUND + CourseResponseDTO or OK + CourseListDTO <br><br>Failure:<br>NO_CONTENT |
+| PUT | /course-approval/{id}| Approve a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| PUT | /course-disapproval/{id}| Disapprove a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| PUT | /course-closing/{id}| Close a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| DELETE | /course/{id} | Delete a course | @PathVariable int id | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND 
 
 # Location Controller
 | Type | URL | Description | Parameters | Operation |
