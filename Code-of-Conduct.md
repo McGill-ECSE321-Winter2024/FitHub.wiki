@@ -1,5 +1,7 @@
 # Code of Conduct
 
+The code of conduct provides a set of rules that all members should follow throughout the code development process. Its goal is to help manage the project and ensure consistency in coding style.
+
 ## Making Issues
 - [ ] Assign issues to the current project milestone based on its deliverable number.
 - [ ] Assign issues to at least one appropriate label.
