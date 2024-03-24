@@ -1,0 +1,1 @@
+This section outlines all REST Controller Integration Tests done by sending request on Swagger, including screenshots for each endpoint.
