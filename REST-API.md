@@ -48,6 +48,7 @@ This section provides brief documentation for each of our RESTful service endpoi
 | PUT | /course-approval/{id}| Approve a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
 | PUT | /course-disapproval/{id}| Disapprove a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
 | PUT | /course-closing/{id}| Close a course | PathVariable int id | Success:<br>ACCEPTED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| POST| /courses/ | Create a course | @RequestBody<br> CourseResponseDTO courseResponse| Success:<br>CREATED + CourseResponseDTO<br><br>Failure:<br>BAD_REQUEST |
 | DELETE | /course/{id} | Delete a course | @PathVariable int id | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND 
 
 # Location Controller
