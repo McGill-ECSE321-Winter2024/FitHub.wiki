@@ -28,6 +28,8 @@ From the terminal, run the following commands in order, which will then show the
 
 You can also run the following command to generate test coverage reports.
 
+`cd sportcenter`
+
 `./gradlew jacocoTestCoverageVerification`
 
 
