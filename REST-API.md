@@ -59,7 +59,11 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Registration Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
-| - | - | - | - | - |
+| GET | /registrations/{id} | Find a registration based on a key| @PathVariable Registration.Key key | Success:<br>FOUND + RegistrationResponseDTO <br><br>Failure:<br>BAD_REQUEST |
+| GET | /registrations/| Find all registrations | - | Success:<br>FOUND + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| PUT | /registrations/| Update a registration | @RequestParam Integer customerId, @RequestParam Integer sessionId | Success:<br>ACCEPTED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| POST | /registrations/ | Create a registration | @RequestParam Integer customerId, @RequestParam Integer sessionId| Success:<br>CREATED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| DELETE | /registrations/{id} | Delete a course | @RequestParam Integer customerId, @RequestParam Integer sessionId | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND
 
 # Billing Account Controller
 | Type | URL | Description | Parameters | Operation |
