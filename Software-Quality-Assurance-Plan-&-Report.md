@@ -20,7 +20,7 @@ Pull requests were required for every change being pushed to our deliverable bra
 # Testing Report
 
 ## Code Coverage
-After implementing all our tests, we were able to reach a test coverage of 73%, which is close to our goal of 70% that we had set beforehand. The remaining 30% of code that was not covered was mainly due to the limited time we had, so we had to manage our time and focus on the most important parts of the testing. As it is realistically challenging to cover every branch condition (e.g. in if/else statements) in all of our methods, we decided to better use our time on more important test cases that would ensure that the application works as intended instead of creating some tests that wouldn't be very useful. Despite the limited coverage, we still managed to cover a significant part of our methods.
+After implementing all our tests, we were able to reach a test coverage of 73%, which is exceeds our goal of 70% that we had set beforehand. The remaining 30% of code that was not covered was mainly due to the limited time we had, so we had to manage our time and focus on the most important parts of the testing. As it is realistically challenging to cover every branch condition (e.g. in if/else statements) in all of our methods, we decided to better use our time on more important test cases that would ensure that the application works as intended instead of creating some tests that wouldn't be very useful. Despite the limited coverage, we still managed to cover a significant part of our methods.
 
 <img width="1110" alt="image" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/124177064/0e2d519a-f3e1-4cac-b89e-11c3d7f3511a">
 
