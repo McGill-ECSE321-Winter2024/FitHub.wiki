@@ -58,7 +58,7 @@ This section provides brief documentation for each of our RESTful service endpoi
 | PUT | /locations/ | Update a location | @RequestBody LocationRequestDTO location | Success:<br>ACCEPTED + LocationResponseDTO <br><br>Failure:<br>BAD_REQUEST
 | GET | /locations/{id} | Find a location | @PathVariable Integer id | Success:<br>FOUND + LocationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
 | GET | /locations/ | Find all locations | - | Success:<br>OK + LocationListDTO<br><br>Failure:<br>NO_CONTENT |
-| DELETE | /locations/{id} / Delete a location | @PathVariable Integer id | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND or BAD_REQUEST |
+| DELETE | /locations/{id} / Delete a location | @PathVariable Integer id | - | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND or BAD_REQUEST |
 
 # Registration Controller
 | Type | URL | Description | Parameters | Operation |
