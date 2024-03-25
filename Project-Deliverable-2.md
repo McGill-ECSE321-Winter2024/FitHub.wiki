@@ -26,3 +26,8 @@ From the terminal, run the following commands in order, which will then show the
 
 `./gradlew clean build --refresh-dependencies`
 
+You can also run the following command to generate test coverage reports.
+
+`./gradlew jacocoTestCoverageVerification`
+
+
