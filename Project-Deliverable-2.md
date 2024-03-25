@@ -16,8 +16,8 @@ See [Software Quality Assurance Plan & Report](https://github.com/McGill-ECSE321
 
 ## Location Service and Controller coverage:
 <img width="1050" alt="Screenshot 2024-03-25 at 12 29 10 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/c301a07d-35c5-4c26-9a22-0dfda9708d28">
+<img width="1054" alt="Screenshot 2024-03-25 at 12 32 53 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/f51f4730-aa0a-4386-9637-3477a8547cd3">
 
-<img width="1049" alt="Screenshot 2024-03-25 at 12 25 50 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/9bef31bc-ff63-42c4-9347-64e560e50bcf">
 
 ## Course Service and Controller coverage:
 <img width="1050" alt="Screenshot 2024-03-25 at 12 29 48 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/97b240d7-10af-4e36-8f9d-f47baaf28a57">
