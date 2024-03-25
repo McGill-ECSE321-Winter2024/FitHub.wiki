@@ -28,7 +28,14 @@ Creating a session POST request:
 Creating a course POST request:
 <img width="851" alt="Screenshot 2024-03-25 at 4 47 20 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/79d0df8a-0a96-424b-86e0-0aa973b65e0d">
 
+We can then update the course:
+<img width="851" alt="Screenshot 2024-03-25 at 5 16 59 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/32fbff41-253f-4ea3-89e4-203a5dfeed7b">
 
+We can get that course:
+<img width="851" alt="Screenshot 2024-03-25 at 5 17 53 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/9456acec-d3c1-4de5-8e21-f85a5e3a7ec6">
+
+And finally we can delete it (note the successful 204 status code)
+<img width="851" alt="Screenshot 2024-03-25 at 5 18 38 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/c8dc673a-e4ce-45cb-a10b-611a23ba4e65">
 
 
 # Location Controller
