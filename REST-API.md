@@ -60,10 +60,12 @@ This section provides brief documentation for each of our RESTful service endpoi
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
 | GET | /registrations/{id} | Find a registration based on a key| @PathVariable Registration.Key key | Success:<br>FOUND + RegistrationResponseDTO <br><br>Failure:<br>BAD_REQUEST |
-| GET | /registrations/| Find all registrations | - | Success:<br>FOUND + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
-| PUT | /registrations/| Update a registration | @RequestParam Integer customerId, @RequestParam Integer sessionId | Success:<br>ACCEPTED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
-| POST | /registrations/ | Create a registration | @RequestParam Integer customerId, @RequestParam Integer sessionId| Success:<br>CREATED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
-| DELETE | /registrations/{id} | Delete a course | @RequestParam Integer customerId, @RequestParam Integer sessionId | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND
+| GET | /sessions/{sessionId}/customers/ | Find all customers registered to a specific session | @PathVariable Integer sessionId | Success:<br>FOUND + AccountListDTO <br><br>Failure: If list empty + NO_CONTENT, otherwise + BAD_REQUEST |
+| GET | /customers/{customerId}/sessions | Find all sessions registered to a specific customer | @PathVariable Integer customerId | Success:<br>FOUND + SessionListDTO <br><br>Failure: If list empty + NO_CONTENT, otherwise + BAD_REQUEST |
+| GET | /registrations/| Find all registrations | - | Success:<br>FOUND + RegistrationListDTO<br><br>Failure:<br>BAD_REQUEST |
+| PUT | /registrations/| Update a registration | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId | Success:<br>ACCEPTED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| POST | /registrations/ | Create a registration | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId| Success:<br>CREATED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| DELETE | /registrations/ | Delete a course | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND |
 
 # Billing Account Controller
 | Type | URL | Description | Parameters | Operation |
