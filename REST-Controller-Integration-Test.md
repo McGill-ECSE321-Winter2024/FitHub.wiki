@@ -17,8 +17,7 @@ Now if I want to edit my instructor Bernard, I can do this:
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/ab50dc13-c034-46c0-94eb-ebb8f227d56c)
 ![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/36bfb251-fcef-4513-954e-8d6ce7ae9fcb)
 Finally I can delete my instructor:
-
-And verify it isn't there anymore:
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/06d42616-1d51-4e27-afe4-9d8f7995c472)
 
 
 # Session Controller
