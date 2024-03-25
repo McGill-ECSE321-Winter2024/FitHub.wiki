@@ -29,12 +29,13 @@ BillingAccount Service and Controller:
 <img width="1111" alt="Screenshot 2024-03-25 at 12 26 48 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/e0a97733-7304-4af6-bc91-682b88e37991">
 
 Registration Service and Controller:
-
+<img width="1043" alt="Screenshot 2024-03-25 at 12 30 59 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/39d0dbb5-f235-44d6-814a-a5d831a75ed5">
 <img width="1011" alt="Screenshot 2024-03-25 at 12 27 21 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/f626a41b-fd3e-443a-94de-554cf272a58c">
 
 
-SportCenter Service and Controller:
 
+SportCenter Service and Controller:
+<img width="1112" alt="Screenshot 2024-03-25 at 12 31 13 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/3525975d-3f77-4ca7-b24a-e71d1c1092ad">
 <img width="980" alt="Screenshot 2024-03-25 at 12 27 47 AM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/63174744/952f9f6d-f713-4ad3-ba8c-b1da527a216f">
 
 # Key Decisions
