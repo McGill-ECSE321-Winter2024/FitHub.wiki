@@ -45,7 +45,8 @@ Date : Friday March 1st
 
 Key design decisions:
 * Decide business logic to implement.
-* Describe use cases which we should be covering with our service classes.
+* Specify the use cases that need to be implemented within each service class. 
+* Determine how actions concerning two objects (user registering to session) should be handle by which classes. 
 
 ## Meeting minutes 2
 
@@ -54,5 +55,16 @@ Date : Friday March 15
 Key design decisions:
 * Decide on a convention to follow when implementing REST controller.
 * Decide on a test coverage goal to reach when testing services classes and REST controllers.
+* Determine which methods should be focused on in testing. 
+
+## Meeting minutes 3
+
+Date : Friday March 22
+
+Key design decisions:
+* Finalize the HTTP status we want to send based on the failure of the request. 
+* Decide how the testplan documentation should be constructed. 
+* Decide how documentation for the API endpoints should be formatted. 
+
 
 
