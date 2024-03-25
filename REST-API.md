@@ -64,10 +64,10 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Billing Account Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
-| GET | /billing-accounts/{id} | Find a billing account with given Id | @PathVariable int id | Success:<br>FOUND + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| GET | /billing-accounts | Find all billing accounts | - | Success:<br>OK+ BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| GET | /customers/{cId}/billing-accounts | Find all billing accounts of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| GET | /customers/{cId}/billing-account | Find the default billing account of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| POST   | /customers/{cId}/billing-accounts | Creates a new<br>billing account | @RequestBody BillingAccountRequestDTO account, @PathVariable int cId| Success:<br>CREATED + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message |
-| PUT | /customers/{cId}/billing-accounts/{id} | Update fields of a billing account | @RequestBody BillingAccountRequestDTO account, @PathVariable int cId, @PathVariable int id | Success:<br>ACCEPTED + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST + error message|
-| DELETE | /customers/{cId}/billing-accounts/{id} |Delete a billing account | @PathVariable int cId, @PathVariable int id | Success:<br>204 NO_CONTENT <br><br>Failure:<br> 404 BAD_REQUEST |
+| GET | /billing-accounts/{id} | Find a billing account with given Id | @PathVariable int id | Success:<br>FOUND + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| GET | /billing-accounts | Find all billing accounts | - | Success:<br>OK + BillingAccountListDTO or NO_CONTENT + BillingAccountListDTO<br><br>Failure:<br>BAD_REQUEST |
+| GET | /customers/{cId}/billing-accounts | Find all billing accounts of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountListDTO or NO_CONTENT + Billling AccountListDTO<br><br>Failure:<br>BAD_REQUEST |
+| GET | /customers/{cId}/billing-account | Find the default billing account of a customer | @PathVariable int cId | Success:<br>OK + BillingAccountResponseDTO or NO_CONTENT + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST | 
+| POST   | /customers/{cId}/billing-accounts | Creates a new<br>billing account | @RequestBody BillingAccountRequestDTO account, @PathVariable int cId| Success:<br>CREATED + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| PUT | /customers/{cId}/billing-accounts/{id} | Update fields of a billing account | @RequestBody BillingAccountRequestDTO account, @PathVariable int cId, @PathVariable int id | Success:<br>ACCEPTED + BillingAccountResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| DELETE | /customers/{cId}/billing-accounts/{id} |Delete a billing account | @PathVariable int cId, @PathVariable int id | Success:<br>204 NO_CONTENT <br><br>Failure:<br> 404 NOT_FOUND |
