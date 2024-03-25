@@ -4,7 +4,22 @@ This section outlines all REST Controller Integration Tests done by sending requ
 [insert screenshots]
 
 # Account Controller
-[insert screenshots]
+For instance, we can create a new instructor like so:
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/93071137-5912-42e6-b4f6-da4f83e9531c)
+We obtain the following response:
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/7ee5a20d-2516-484a-890b-ef74dbdd0f66)
+Using this ID we can get the instructor information
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/1477c0ff-de1c-42ac-802f-5e139fb2754b)
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/9bdd722e-87e0-479b-9e92-dd39943ff69a)
+I can also GET all accounts:
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/9d338b59-f634-490b-96f4-1452c30c97ec)
+Now if I want to edit my instructor Bernard, I can do this:
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/ab50dc13-c034-46c0-94eb-ebb8f227d56c)
+![image](https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/25423230/36bfb251-fcef-4513-954e-8d6ce7ae9fcb)
+Finally I can delete my instructor:
+
+And verify it isn't there anymore:
+
 
 # Session Controller
 [insert screenshots]
