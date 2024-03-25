@@ -54,7 +54,11 @@ This section provides brief documentation for each of our RESTful service endpoi
 # Location Controller
 | Type | URL | Description | Parameters | Operation |
 | --- | --- | --- | --- | --- |
-| - | - | - | - | - |
+| POST | /locations/ | Create a location | @RequestBody LocationRequestDTO location | Success:<br>CREATED + LocationResponseDTO <br><br>Failure:<br>BAD_REQUEST |
+| PUT | /locations/ | Update a location | @RequestBody LocationRequestDTO location | Success:<br>ACCEPTED + LocationResponseDTO <br><br>Failure:<br>BAD_REQUEST
+| GET | /locations/{id} | Find a location | @PathVariable Integer id | Success:<br>FOUND + LocationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
+| GET | /locations/ | Find all locations | - | Success:<br>OK + LocationListDTO<br><br>Failure:<br>NO_CONTENT |
+| DELETE | /locations/{id} / Delete a location | @PathVariable Integer id | Success:<br>NO_CONTENT<br><br>Failure:<br>NOT_FOUND or BAD_REQUEST |
 
 # Registration Controller
 | Type | URL | Description | Parameters | Operation |
@@ -65,7 +69,7 @@ This section provides brief documentation for each of our RESTful service endpoi
 | GET | /registrations/| Find all registrations | - | Success:<br>FOUND + RegistrationListDTO<br><br>Failure:<br>BAD_REQUEST |
 | PUT | /registrations/| Update a registration | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId | Success:<br>ACCEPTED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
 | POST | /registrations/ | Create a registration | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId| Success:<br>CREATED + RegistrationResponseDTO<br><br>Failure:<br>BAD_REQUEST |
-| DELETE | /registrations/ | Delete a course | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId | Success:<br>204 NO_CONTENT <br><br>Failure:<br>NOT_FOUND |
+| DELETE | /registrations/ | Cancel a registration | @RequestParam Integer customerId,<br>@RequestParam Integer sessionId | Success:<br>NO_CONTENT <br><br>Failure:<br>NOT_FOUND |
 
 # Billing Account Controller
 | Type | URL | Description | Parameters | Operation |
