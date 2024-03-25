@@ -21,16 +21,22 @@ Finally I can delete my instructor:
 
 
 # Session Controller
-[insert screenshots]
+Creating a session POST request:
+
 
 # Course Controller
-[insert screenshots]
+Creating a course POST request:
+<img width="851" alt="Screenshot 2024-03-25 at 4 47 20 PM" src="https://github.com/McGill-ECSE321-Winter2024/project-group-12/assets/78049425/79d0df8a-0a96-424b-86e0-0aa973b65e0d">
+
+
+
 
 # Location Controller
 [insert screenshots]
 
 # Registration Controller
-[insert screenshots]
+We can start by creating a registration.
+
 
 # Billing Account Controller
 [insert screenshots]
