@@ -13,6 +13,10 @@ AccountService and Controller coverage:
 # Key Decisions
 
 - Link to Issues List of Deliverable 2
+* Decide business logic to implement.
+* Describe use cases which we should be covering with our service classes.
+* Decide on a convention to follow when implementing REST controller.
+* Decide on a test coverage goal to reach when testing services classes and REST controllers.
 
 
 # Fix following the Deliverable 1 feedback
