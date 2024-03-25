@@ -50,7 +50,7 @@ Key design decisions:
 
 ## Meeting minutes 2
 
-Date : Friday March 15
+Date : Friday March 15th
 
 Key design decisions:
 * Decide on a convention to follow when implementing REST controller.
@@ -59,7 +59,7 @@ Key design decisions:
 
 ## Meeting minutes 3
 
-Date : Friday March 22
+Date : Friday March 22nd
 
 Key design decisions:
 * Finalize the HTTP status we want to send based on the failure of the request. 
