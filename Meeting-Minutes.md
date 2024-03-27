@@ -63,8 +63,18 @@ Date : Friday March 22nd
 
 Key design decisions:
 * Finalize the HTTP status we want to send based on the failure of the request. 
-* Decide how the testplan documentation should be constructed. 
+* Decide how the test plan documentation should be constructed. 
 * Decide how documentation for the API endpoints should be formatted. 
+
+# Deliverable 3
+
+## Meeting minutes 1
+
+Date : Wednesday March 27th
+
+Key design decisions:
+* Decide on website design and theme.
+* Decide on frontend roles for deliverable.
 
 
 
