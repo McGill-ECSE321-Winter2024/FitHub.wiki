@@ -70,11 +70,17 @@ Key design decisions:
 
 ## Meeting minutes 1
 
-Date : Wednesday March 27th
+Date: Wednesday, March 27th
 
 Key design decisions:
+* Brainstorm design ideas for the webpage.
 * Decide on website design and theme.
-* Decide on frontend roles for deliverable.
-
+* Decide on frontend roles for the deliverable.
+* Decide how to manage offered courses and display them on the webpage.
+* Change the UML to use String instead of BigInt for card number in BillingAccount.
+* Add verification check that a BillingAccount is associated with a User Account.
+* Add picture field in Course.
+* Add Rating class.
+* Add Recursion class for repeating sessions.
 
 
