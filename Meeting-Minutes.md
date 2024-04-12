@@ -83,4 +83,22 @@ Key design decisions:
 * Add Rating class.
 * Add Recursion class for repeating sessions.
 
+## Meeting minutes 2 
+
+Date: Wednesday, April 3rd
+
+Key design decisions:
+* Change UI design from blue theme to black with solid colors
+* Design popup convention for every one to use
+* Implement UML changes to add pronouns, categories, URLs, etc. 
+
+## Meeting minutes 3
+
+Date: Wednesday, April 10th
+
+Key design decisions:
+* Presentation documentation created
+* Demo design decisions about what features to display
+
+
 
