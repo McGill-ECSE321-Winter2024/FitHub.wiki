@@ -1,6 +1,7 @@
 # Instructions to run application
 
 `cd SportCenter-Frontend`
+
 You can run the `SportcenterApplication.java` in the src/main/java/ca/mcgill/ecse321/sportcenter folder.
 
 `cd ..`
